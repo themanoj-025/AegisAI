@@ -14,7 +14,7 @@ rq>=3.0.0,<4.0
 redis>=8.2.0
 
 # Prompt 4 dependencies
-anthropic>=2.14.0
+anthropic>=2.17.0
 openai>=3.60.0
 tenacity>=9.2.1
 
