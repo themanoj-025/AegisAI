@@ -38,6 +38,8 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
         tini \
         libssl3t64 \
         libzstd1 \
+        login.defs \
+        passwd \
     && rm -rf /var/lib/apt/lists/*
 
 WORKDIR /app
