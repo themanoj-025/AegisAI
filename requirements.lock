@@ -2,7 +2,7 @@ annotated-doc==0.0.5
     # via fastapi
 annotated-types==0.8.0
     # via pydantic
-anthropic==2.20.0
+anthropic==2.24.0
     # via -r requirements.txt
 anyio==4.14.2
     # via
@@ -15,10 +15,6 @@ anyio==4.14.2
     #   watchfiles
 asgiref==3.12.1
     # via opentelemetry-instrumentation-asgi
-async-timeout==5.0.1
-    # via redis
-backports-tarfile==1.2.0
-    # via jaraco-context
 certifi==2026.7.22
     # via
     #   httpcore
@@ -73,7 +69,7 @@ jiter==0.16.0
     #   openai
 limits==5.8.0
     # via slowapi
-openai==3.68.0
+openai==3.74.1
     # via -r requirements.txt
 opentelemetry-api==1.46.1
     # via
@@ -153,7 +149,7 @@ python-dotenv==1.2.4
     #   uvicorn
 pyyaml==6.0.3
     # via uvicorn
-redis==8.2.0
+redis==8.2.1
     # via
     #   -r requirements.txt
     #   rq
