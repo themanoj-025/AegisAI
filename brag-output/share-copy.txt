@@ -1,0 +1,4 @@
+AegisAI reviews GitHub Pull Requests for security vulnerabilities before they merge — verifying webhooks with HMAC-SHA256, scrubbing secrets with regex redaction before anything hits an LLM, and verifying every finding against the actual diff line.
+
+Built with FastAPI, Redis RQ (with Dead Letter Queue), Claude Sonnet / GPT-4o, Prometheus, and OpenTelemetry.
+https://github.com/themanoj-025/AegisAI
