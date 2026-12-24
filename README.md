@@ -1,6 +1,13 @@
 # AegisAI
 
 <p align="center">
+  <a href="./brag-output/brag-readme.mp4">
+    <img src="./brag-output/teaser.gif" alt="AegisAI launch video preview" width="100%" />
+  </a>
+</p>
+
+
+<p align="center">
   <img src="https://img.shields.io/badge/AegisAI-AI%20Code%20Review-blue?style=for-the-badge" alt="AegisAI header banner: AI Code Review">
 </p>
 
