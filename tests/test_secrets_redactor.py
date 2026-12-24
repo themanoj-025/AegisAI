@@ -70,3 +70,6 @@ class TestRedactSecrets:
         text = 'api_key: "1234567890abcdef1234"'
         result = redact_secrets(text)
         assert "1234567890abcdef1234" not in result
+
+    def test_empty_string(self) -> None:
+        assert redact_secrets("") == ""
