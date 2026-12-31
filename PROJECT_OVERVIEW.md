@@ -520,7 +520,6 @@ Total automated test files cataloged: 24 (195 total test functions).
 | [`tests/test_repo_manager_v2.py`](tests/test_repo_manager_v2.py) | Unit / PR Security | 3 | Automated execution via pytest |
 | [`tests/test_review_worker.py`](tests/test_review_worker.py) | Unit / PR Security | 3 | Automated execution via pytest |
 | [`tests/test_secrets_redactor.py`](tests/test_secrets_redactor.py) | Unit / PR Security | 11 | Automated execution via pytest |
-| [`tests/test_secrets_redactor_v2.py`](tests/test_secrets_redactor_v2.py) | Unit / PR Security | 4 | Automated execution via pytest |
 | [`tests/test_security_agent.py`](tests/test_security_agent.py) | Unit / PR Security | 19 | Automated execution via pytest |
 | [`tests/test_services.py`](tests/test_services.py) | Unit / PR Security | 37 | Automated execution via pytest |
 | [`tests/test_structured_logging.py`](tests/test_structured_logging.py) | Unit / PR Security | 3 | Automated execution via pytest |
@@ -806,7 +805,6 @@ Total tracked files in repository tree: 126
 | [`tests/test_repo_manager_v2.py`](tests/test_repo_manager_v2.py) | `.py` | 64 | 2836 | Automated test suite component |
 | [`tests/test_review_worker.py`](tests/test_review_worker.py) | `.py` | 52 | 2361 | Automated test suite component |
 | [`tests/test_secrets_redactor.py`](tests/test_secrets_redactor.py) | `.py` | 72 | 2941 | Automated test suite component |
-| [`tests/test_secrets_redactor_v2.py`](tests/test_secrets_redactor_v2.py) | `.py` | 27 | 851 | Automated test suite component |
 | [`tests/test_security_agent.py`](tests/test_security_agent.py) | `.py` | 201 | 7840 | Automated test suite component |
 | [`tests/test_services.py`](tests/test_services.py) | `.py` | 275 | 9777 | Automated test suite component |
 | [`tests/test_structured_logging.py`](tests/test_structured_logging.py) | `.py` | 54 | 1706 | Automated test suite component |

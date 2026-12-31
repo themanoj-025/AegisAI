@@ -1,6 +1,13 @@
 # AegisAI
 
 <p align="center">
+  <a href="./brag-output/brag-readme.mp4">
+    <img src="./brag-output/teaser.gif" alt="AegisAI launch video preview" width="100%" />
+  </a>
+</p>
+
+
+<p align="center">
   <img src="https://img.shields.io/badge/AegisAI-AI%20Code%20Review-blue?style=for-the-badge" alt="AegisAI header banner: AI Code Review">
 </p>
 
@@ -16,9 +23,6 @@
 > An automated, security-focused code review agent for GitHub Pull Requests. It analyzes PR diffs in repository context, redacts sensitive tokens, classifies vulnerabilities through a hybrid deterministic and LLM reasoning pipeline (Claude / GPT), and posts line-anchored review comments prior to merge.
 
 **Status:** Prototype portfolio project. Built to demonstrate asynchronous webhook ingestion, resilient task queues (RQ with Dead Letter Queue), secret redaction, and multi-provider LLM orchestration. Not an officially accredited static analysis tool.
-
-<!-- TODO[L2-01]: Capture an end-to-end pull request review comment screenshot; save to docs/assets/pr-review.png (owner: Maintainer) -->
-
 <p align="center">
   <a href="#what-it-does">What It Does</a> •
   <a href="#quick-facts">Quick Facts</a> •
