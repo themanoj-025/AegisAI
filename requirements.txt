@@ -1,4 +1,4 @@
-fastapi>=0.168.3
+fastapi>=0.168.5
 uvicorn[standard]>=0.58.0
 pydantic-settings>=2.16.4
 python-dotenv>=1.2.4
@@ -14,8 +14,8 @@ rq>=3.1.0,<4.0
 redis>=8.2.1
 
 # Prompt 4 dependencies
-anthropic>=2.23.0
-openai>=3.74.0
+anthropic>=2.25.0
+openai>=3.74.1
 tenacity>=9.2.1
 
 # Observability
@@ -24,7 +24,7 @@ prometheus-client>=0.27.0
 # OpenTelemetry distributed tracing (optional, enabled via OTEL_ENABLED=true)
 opentelemetry-api>=1.46.2,<2.0
 opentelemetry-sdk>=1.46.2,<2.0
-opentelemetry-exporter-otlp-proto-grpc>=1.46.1,<2.0
+opentelemetry-exporter-otlp-proto-grpc>=1.46.2,<2.0
 opentelemetry-instrumentation-fastapi>=0.67b2,<1.0
 
 # Transitive deps pinned to floor versions with HIGH CVE fixes (Trivy, 2026-09-17):
